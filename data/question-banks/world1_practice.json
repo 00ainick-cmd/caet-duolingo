@@ -1,0 +1,8 @@
+{
+  "bankId": "world1_practice",
+  "questions": [
+    {"id": "p1", "prompt": "What does SDS stand for?", "answer": "Safety Data Sheet"},
+    {"id": "p2", "prompt": "What class extinguisher for energized electrical fire?", "answer": "Class C"},
+    {"id": "p3", "prompt": "Name one basic shop PPE item.", "answer": "Safety glasses"}
+  ]
+}

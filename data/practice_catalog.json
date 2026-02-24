@@ -1,0 +1,22 @@
+{
+  "tools": [
+    {
+      "id": "flashcards",
+      "name": "Flashcards",
+      "description": "Quick recall drills for key safety terms.",
+      "sampleBank": "world1_practice.json"
+    },
+    {
+      "id": "jeopardy",
+      "name": "Jeopardy",
+      "description": "Team-style challenge board placeholder.",
+      "sampleBank": "world1_practice.json"
+    },
+    {
+      "id": "practice_quiz",
+      "name": "Practice Quiz",
+      "description": "Non-official quiz run for extra reps.",
+      "sampleBank": "world1_practice.json"
+    }
+  ]
+}

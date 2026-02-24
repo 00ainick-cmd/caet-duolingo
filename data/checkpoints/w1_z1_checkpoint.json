@@ -1,0 +1,70 @@
+{
+  "id": "w1_z1_checkpoint",
+  "worldId": "w1",
+  "zoneId": "z1",
+  "title": "World 1 Zone 1 Checkpoint",
+  "description": "Official mastery check for foundational shop safety outcomes.",
+  "passPercent": 80,
+  "questions": [
+    {
+      "id": "q1",
+      "objectiveId": "OBJ-SAF-001",
+      "prompt": "Which PPE is mandatory before entering an active avionics shop floor?",
+      "options": [
+        {"id": "a", "text": "Safety glasses and closed-toe shoes"},
+        {"id": "b", "text": "Only hearing protection"},
+        {"id": "c", "text": "No PPE unless soldering"},
+        {"id": "d", "text": "Only cotton gloves"}
+      ],
+      "correctOption": "a"
+    },
+    {
+      "id": "q2",
+      "objectiveId": "OBJ-SAF-002",
+      "prompt": "What is the first action after spotting a fluid spill near a workbench?",
+      "options": [
+        {"id": "a", "text": "Ignore it if small"},
+        {"id": "b", "text": "Report and isolate the area"},
+        {"id": "c", "text": "Take a photo and keep working"},
+        {"id": "d", "text": "Wait for break time"}
+      ],
+      "correctOption": "b"
+    },
+    {
+      "id": "q3",
+      "objectiveId": "OBJ-SAF-003",
+      "prompt": "A small energized electrical fire should use which extinguisher class?",
+      "options": [
+        {"id": "a", "text": "Class A"},
+        {"id": "b", "text": "Class B"},
+        {"id": "c", "text": "Class C"},
+        {"id": "d", "text": "Water only"}
+      ],
+      "correctOption": "c"
+    },
+    {
+      "id": "q4",
+      "objectiveId": "OBJ-SAF-004",
+      "prompt": "During an alarm, what is the correct general sequence?",
+      "options": [
+        {"id": "a", "text": "Finish task, then exit"},
+        {"id": "b", "text": "Silence alarm then continue"},
+        {"id": "c", "text": "Stop work, secure immediate hazards, evacuate"},
+        {"id": "d", "text": "Wait for supervisor email"}
+      ],
+      "correctOption": "c"
+    },
+    {
+      "id": "q5",
+      "objectiveId": "OBJ-SAF-005",
+      "prompt": "Which SDS section identifies first-aid measures?",
+      "options": [
+        {"id": "a", "text": "Section 4"},
+        {"id": "b", "text": "Section 16"},
+        {"id": "c", "text": "Section 1"},
+        {"id": "d", "text": "Section 10"}
+      ],
+      "correctOption": "a"
+    }
+  ]
+}

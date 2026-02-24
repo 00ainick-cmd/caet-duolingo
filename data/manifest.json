@@ -1,0 +1,38 @@
+{
+  "worlds": [
+    {
+      "id": "w1",
+      "title": "World 1: Safety Foundations",
+      "zones": [
+        {
+          "id": "z1",
+          "title": "Zone 1: Shop Safety Basics",
+          "checkpointId": "w1_z1_checkpoint",
+          "nodes": [
+            {
+              "id": "n1",
+              "title": "Intro to Shop Safety",
+              "estimatedMinutes": 8,
+              "objectiveRefs": ["OBJ-SAF-001", "OBJ-SAF-002"],
+              "htmlPath": "nodes/w1/z1/W1-Z1-N1_intro.html"
+            },
+            {
+              "id": "n2",
+              "title": "Fire Safety Basics",
+              "estimatedMinutes": 10,
+              "objectiveRefs": ["OBJ-SAF-003", "OBJ-SAF-004"],
+              "htmlPath": "nodes/w1/z1/W1-Z1-N2_fire-safety-basics.html"
+            },
+            {
+              "id": "n3",
+              "title": "SDS and HazCom Basics",
+              "estimatedMinutes": 9,
+              "objectiveRefs": ["OBJ-SAF-005", "OBJ-SAF-006"],
+              "htmlPath": "nodes/w1/z1/W1-Z1-N3_sds-hazcom-basics.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

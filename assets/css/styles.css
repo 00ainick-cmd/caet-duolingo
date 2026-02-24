@@ -1,0 +1,75 @@
+:root {
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0 1rem 2rem;
+  background: #f7f7f7;
+}
+
+.page-header {
+  background: #103a5c;
+  color: #fff;
+  margin: 0 -1rem 1rem;
+  padding: 1rem;
+}
+
+a { color: #d6ebff; }
+
+.world-card,
+.zone-card,
+.node-row,
+.meta-card,
+.practice-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.actions-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+button {
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #6c757d;
+}
+
+.node-frame {
+  width: 100%;
+  min-height: 420px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.notice {
+  background: #fff3cd;
+  border: 1px solid #ffe69c;
+  border-radius: 6px;
+  padding: 0.75rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+}
+
+.small {
+  font-size: 0.9rem;
+  color: #555;
+}

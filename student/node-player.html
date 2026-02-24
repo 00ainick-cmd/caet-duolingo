@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Node Player</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="page-header">
+    <h1 id="node-title">Node</h1>
+    <p><a href="./dashboard.html">← Back to Dashboard</a></p>
+  </header>
+
+  <main>
+    <section class="meta-card">
+      <p><strong>Estimated time:</strong> <span id="node-est-time"></span></p>
+      <p><strong>Objective refs:</strong> <span id="node-objective-refs"></span></p>
+      <p><strong>Status:</strong> <span id="node-status">Not started</span></p>
+      <div class="actions-row">
+        <button id="mark-complete">Mark Complete</button>
+        <button id="go-next-node">Next Node</button>
+      </div>
+    </section>
+
+    <section>
+      <iframe id="node-frame" title="Node content" class="node-frame"></iframe>
+    </section>
+  </main>
+
+  <script type="module" src="../assets/js/ui-node-player.js"></script>
+</body>
+</html>
