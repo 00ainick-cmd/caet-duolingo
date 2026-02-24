@@ -1,0 +1,10 @@
+{
+  "objectives": [
+    {"id": "OBJ-SAF-001", "label": "Identify required PPE for shop entry."},
+    {"id": "OBJ-SAF-002", "label": "Explain hazard reporting basics."},
+    {"id": "OBJ-SAF-003", "label": "Recognize correct extinguisher classes for common shop fires."},
+    {"id": "OBJ-SAF-004", "label": "State evacuation and alarm response order."},
+    {"id": "OBJ-SAF-005", "label": "Locate key fields on an SDS document."},
+    {"id": "OBJ-SAF-006", "label": "Describe HazCom label elements."}
+  ]
+}
